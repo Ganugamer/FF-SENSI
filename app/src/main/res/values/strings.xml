@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">FF Sensi</string>
+    <string name="hero_badge">FREE FIRE 200-SCALE TUNER</string>
+    <string name="hero_title">Best Sensitivity\nFinder</string>
+    <string name="hero_subtitle">Dial in crisp drag headshots tailored to your phone &amp; RAM.</string>
+
+    <string name="step_1_label">Device</string>
+    <string name="step_2_label">RAM</string>
+    <string name="step_3_label">Results</string>
+
+    <string name="step_1_title">Select Brand &amp; Model</string>
+    <string name="step_1_subtitle">Choose your phone or pick Custom Phone below</string>
+    <string name="search_placeholder">Search brand or model (e.g. Poco X6, iPhone 15)</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="filter_all">All</string>
+    <string name="custom_phone_title">Other / Custom Phone</string>
+    <string name="custom_phone_subtitle">Use tuned universal profile for any Android device</string>
+    <string name="custom_phone_input_label">Optional phone name</string>
+    <string name="custom_phone_input_placeholder">e.g. Infinix GT 20 Pro</string>
+    <string name="no_models_found">No matching phones found</string>
+    <string name="no_models_hint">Try a shorter search or tap Other / Custom Phone below.</string>
+    <string name="selected_device_label">Selected Device</string>
+    <string name="change_button">Change</string>
+
+    <string name="step_2_title">Select Your RAM</string>
+    <string name="step_2_subtitle">Touch response and frame stability scale with memory</string>
+
+    <string name="step_3_title">Optimized Sensitivity</string>
+    <string name="step_3_subtitle">Tuned on the Free Fire 0–200 scale</string>
+    <string name="playstyle_label">Playstyle</string>
+    <string name="playstyle_balanced">Balanced</string>
+    <string name="playstyle_headshot">One-Tap</string>
+    <string name="playstyle_rush">Rush SMG</string>
+
+    <string name="sens_general">General</string>
+    <string name="sens_red_dot">Red Dot</string>
+    <string name="sens_2x_scope">2x Scope</string>
+    <string name="sens_4x_scope">4x Scope</string>
+    <string name="sens_sniper_scope">Sniper Scope</string>
+    <string name="sens_free_look">Free Look</string>
+    <string name="scale_suffix">/ 200</string>
+
+    <string name="hardware_tuning_title">Hardware Recommendations</string>
+    <string name="fire_button_label">Fire Button Size</string>
+    <string name="dpi_label">Recommended DPI</string>
+    <string name="pro_tip_title">Pro Aim Note</string>
+
+    <string name="copy_settings">Copy Settings</string>
+    <string name="settings_copied">Copied!</string>
+    <string name="copied_snackbar">Sensitivity settings copied to clipboard</string>
+    <string name="reset_button">Reset / Check Another Phone</string>
+    <string name="hero_banner_cd">Dark tactical gaming header graphic</string>
+    <string name="selected_cd">Selected</string>
+
+    <string name="login_badge">PLAYER ACCESS</string>
+    <string name="login_title">FF Sensi Login</string>
+    <string name="login_subtitle">Enter your player credentials to unlock the 200-scale tuner.</string>
+    <string name="login_username_label">Username</string>
+    <string name="login_username_placeholder">Enter username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_placeholder">Enter password</string>
+    <string name="login_button">Login</string>
+    <string name="login_error_invalid">Invalid Username or Password!</string>
+    <string name="login_toggle_password_show">Show password</string>
+    <string name="login_toggle_password_hide">Hide password</string>
+    <string name="login_get_key_button">Get Key</string>
+    <string name="login_get_key_helper">Message on Telegram to get your Username &amp; Key</string>
+    <string name="login_get_key_error">Could not open Telegram link</string>
+    <string name="logout_button">Logout</string>
+</resources>

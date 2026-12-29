@@ -1,0 +1,6 @@
+{
+  "name": "FF Sensi",
+  "description": "Find optimized Free Fire sensitivity settings (200 scale), fire button size, and DPI recommendations tailored to your mobile brand, model, and RAM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
