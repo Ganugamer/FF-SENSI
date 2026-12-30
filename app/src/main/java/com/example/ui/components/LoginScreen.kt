@@ -88,6 +88,9 @@ import com.example.R
 import com.example.ui.theme.BorderSubtle
 import com.example.ui.theme.ElectricYellow
 import com.example.ui.theme.ErrorRed
+import com.example.ui.theme.InstagramCoral
+import com.example.ui.theme.InstagramPink
+import com.example.ui.theme.InstagramPurple
 import com.example.ui.theme.NeonOrange
 import com.example.ui.theme.ObsidianBg
 import com.example.ui.theme.SurfaceDark
@@ -517,47 +520,115 @@ fun LoginScreen(
                     Spacer(modifier = Modifier.height(10.dp))
 
                     val getKeyErrorText = stringResource(R.string.login_get_key_error)
+                    val instagramErrorText = stringResource(R.string.login_instagram_error)
+                    val instagramGradient = remember {
+                        Brush.horizontalGradient(
+                            colors = listOf(InstagramPurple, InstagramPink, InstagramCoral),
+                        )
+                    }
 
-                    // Secondary Get Key button opening Telegram
-                    OutlinedButton(
-                        onClick = {
-                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                            runCatching {
-                                val intent = Intent(
-                                    Intent.ACTION_VIEW,
-                                    Uri.parse("https://t.me/Trading_expert_69"),
-                                )
-                                context.startActivity(intent)
-                            }.onFailure {
-                                Toast.makeText(context, getKeyErrorText, Toast.LENGTH_SHORT).show()
-                            }
-                        },
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(48.dp)
-                            .testTag("get_key_button"),
-                        shape = RoundedCornerShape(14.dp),
-                        border = BorderStroke(1.dp, ElectricYellow.copy(alpha = 0.55f)),
-                        colors = ButtonDefaults.outlinedButtonColors(
-                            containerColor = ElectricYellow.copy(alpha = 0.08f),
-                            contentColor = ElectricYellow,
-                        ),
-                        contentPadding = PaddingValues(horizontal = 20.dp),
+                    // Side-by-side Get Key (Telegram) & Instagram buttons
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Icon(
-                            imageVector = Icons.Rounded.Key,
-                            contentDescription = null,
-                            tint = ElectricYellow,
-                            modifier = Modifier.size(18.dp),
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(
-                            text = stringResource(R.string.login_get_key_button),
-                            style = MaterialTheme.typography.labelLarge.copy(
-                                fontSize = 14.sp,
-                                letterSpacing = 0.8.sp,
+                        OutlinedButton(
+                            onClick = {
+                                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                runCatching {
+                                    val intent = Intent(
+                                        Intent.ACTION_VIEW,
+                                        Uri.parse("https://t.me/Trading_expert_69"),
+                                    )
+                                    context.startActivity(intent)
+                                }.onFailure {
+                                    Toast.makeText(context, getKeyErrorText, Toast.LENGTH_SHORT).show()
+                                }
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .height(48.dp)
+                                .testTag("get_key_button"),
+                            shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, ElectricYellow.copy(alpha = 0.55f)),
+                            colors = ButtonDefaults.outlinedButtonColors(
+                                containerColor = ElectricYellow.copy(alpha = 0.08f),
+                                contentColor = ElectricYellow,
                             ),
-                        )
+                            contentPadding = PaddingValues(horizontal = 10.dp),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Key,
+                                contentDescription = null,
+                                tint = ElectricYellow,
+                                modifier = Modifier.size(17.dp),
+                            )
+                            Spacer(modifier = Modifier.width(6.dp))
+                            Text(
+                                text = stringResource(R.string.login_get_key_button),
+                                style = MaterialTheme.typography.labelLarge.copy(
+                                    fontSize = 13.sp,
+                                    letterSpacing = 0.4.sp,
+                                ),
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
+
+                        OutlinedButton(
+                            onClick = {
+                                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                runCatching {
+                                    val intent = Intent(
+                                        Intent.ACTION_VIEW,
+                                        Uri.parse("https://instagram.com/g.s.ramgarh"),
+                                    )
+                                    context.startActivity(intent)
+                                }.onFailure {
+                                    Toast.makeText(context, instagramErrorText, Toast.LENGTH_SHORT).show()
+                                }
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .height(48.dp)
+                                .background(
+                                    brush = Brush.horizontalGradient(
+                                        colors = listOf(
+                                            InstagramPurple.copy(alpha = 0.16f),
+                                            InstagramPink.copy(alpha = 0.16f),
+                                            InstagramCoral.copy(alpha = 0.14f),
+                                        ),
+                                    ),
+                                    shape = RoundedCornerShape(14.dp),
+                                )
+                                .testTag("instagram_button"),
+                            shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, instagramGradient),
+                            colors = ButtonDefaults.outlinedButtonColors(
+                                containerColor = androidx.compose.ui.graphics.Color.Transparent,
+                                contentColor = InstagramPink,
+                            ),
+                            contentPadding = PaddingValues(horizontal = 10.dp),
+                        ) {
+                            Icon(
+                                painter = painterResource(R.drawable.ic_instagram),
+                                contentDescription = null,
+                                tint = InstagramPink,
+                                modifier = Modifier.size(17.dp),
+                            )
+                            Spacer(modifier = Modifier.width(6.dp))
+                            Text(
+                                text = stringResource(R.string.login_instagram_button),
+                                style = MaterialTheme.typography.labelLarge.copy(
+                                    fontSize = 13.sp,
+                                    letterSpacing = 0.4.sp,
+                                ),
+                                color = TextPrimary,
+                                maxLines = 1,
+                                softWrap = false,
+                            )
+                        }
                     }
 
                     Spacer(modifier = Modifier.height(8.dp))

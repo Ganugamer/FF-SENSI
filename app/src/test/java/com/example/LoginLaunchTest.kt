@@ -23,6 +23,7 @@ class LoginLaunchTest {
     composeTestRule.onNodeWithTag("username_input").assertIsDisplayed().performTextInput("wrong")
     composeTestRule.onNodeWithTag("password_input").assertIsDisplayed().performTextInput("wrong")
     composeTestRule.onNodeWithTag("get_key_button").assertIsDisplayed()
+    composeTestRule.onNodeWithTag("instagram_button").assertIsDisplayed()
     composeTestRule.onNodeWithTag("get_key_helper_text").assertIsDisplayed()
     composeTestRule.onNodeWithTag("login_button").assertIsDisplayed().performClick()
     composeTestRule.waitForIdle()

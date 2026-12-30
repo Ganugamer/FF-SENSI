@@ -26,3 +26,9 @@ val TextMuted = Color(0xFF6B6B79)
 val SuccessGreen = Color(0xFF00E676)
 val SuccessGreenDim = Color(0xFF0A2E1B)
 val ErrorRed = Color(0xFFFF4D4F)
+
+// Social Brand Accents
+val InstagramPurple = Color(0xFFA855F7)
+val InstagramPink = Color(0xFFE1306C)
+val InstagramCoral = Color(0xFFF77737)
+

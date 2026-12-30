@@ -66,5 +66,7 @@
     <string name="login_get_key_button">Get Key</string>
     <string name="login_get_key_helper">Message on Telegram to get your Username &amp; Key</string>
     <string name="login_get_key_error">Could not open Telegram link</string>
+    <string name="login_instagram_button">Instagram</string>
+    <string name="login_instagram_error">Could not open Instagram link</string>
     <string name="logout_button">Logout</string>
 </resources>
